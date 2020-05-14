@@ -2,7 +2,7 @@
 
 Brief document about using the Java API.
 
-## Script references
+## Script references
 
 A `ScriptRef` holds all the needed data to retrieve a script's source code.
 
