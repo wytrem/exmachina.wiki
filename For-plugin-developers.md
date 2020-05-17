@@ -50,4 +50,22 @@ public class StringPrinter implements Inline {
 }
 ```
 
+## Running a script
+
+Once you got a `ScriptRef`, you can use it to run the referenced script:
+
+```java
+// Retrive the ExMachina engine
+ExMachina exMachina = ExMachina.get();
+
+// Create a ScriptRef
+ScriptRef ref = ScriptRef.inline("print(\"Hi there!\");");
+
+try {
+    // Run the script and get the result
+    Object result = exMachina.eval(ref);
+} catch (ScriptException e) {
+    e.printStackTrace();
+}
+```
 
