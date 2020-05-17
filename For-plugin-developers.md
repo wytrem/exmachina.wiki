@@ -13,7 +13,7 @@ Use this method to reference a script stored in the `scripts/` folder.
 ScriptRef.fromPath("example/some_script")
 ```
 
-### Inline script
+### Inline script
 Use this method to reference an "inlined" script: a script directly referenced by its source code.
 
 ```java
