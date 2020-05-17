@@ -50,8 +50,7 @@ public class StringPrinter implements Inline {
 }
 ```
 
-## Running a script
-
+## Running a script
 Once you got a `ScriptRef`, you can use it to run the referenced script:
 
 ```java
