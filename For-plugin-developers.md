@@ -23,6 +23,8 @@ ScriptRef.inline("print(\"Hi there! I'm an in-lined script\"")
 ### Creating your own ScriptRef
 You can implement your own `ScriptRef`, usually using the the `Inline` interface.
 ```java
+import net.wytrem.spigot.exmachina.refs.Inline;
+
 @SerializableAs("script:stringprinter")
 public class StringPrinter implements Inline {
     private final String theStringToPrint;
