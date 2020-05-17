@@ -1,1 +1,1 @@
-# Creating powerful scripts using ExMachina
+# ExMachina user guide
