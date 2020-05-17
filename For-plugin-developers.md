@@ -69,4 +69,4 @@ try {
     e.printStackTrace();
 }
 ```
-
+You can also use `ExMachina#eval(ScriptRef, Map<String, Object>)` or `ExMachina#eval(ScriptRef, ScriptContext)` to provide additional bindings or context.
