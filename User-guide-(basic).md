@@ -6,13 +6,19 @@ scripts/
 ├── commands
 │   ├── runplayer.js
 │   └── runscript.js
+├── globals
+│   ├── exmachina.js
+│   └── some_global_script.js
 ├── example
 │   ├── greetings.js
 │   ├── some_other_script.js
 │   └── some_script.js
-├── globals
-│   ├── exmachina.js
-│   └── some_global_script.js
 └── utils
     └── bukkit.js
 ```
+
+## How commands work
+
+## Creating your own script
+
+## Using globals
