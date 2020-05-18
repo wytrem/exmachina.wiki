@@ -17,8 +17,9 @@ scripts/
     └── bukkit.js
 ```
 
-## How commands work
-
-## Creating your own script
+## Creating a script
 
 ## Using globals
+
+## Creating a command (advanced)
+
